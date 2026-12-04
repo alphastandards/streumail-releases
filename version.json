@@ -1,6 +1,6 @@
 {
- "version": "1.1.0",
- "file": "Streumail-1.1.0.exe",
- "sha256": "d8d03711bfe2fb0042f90ed8a4bc6d013444f3885a6c64bb380e46db9bfe399a",
- "notes": "Mehrere Kampagnen, Anhänge mit Regeln, automatische Updates"
+ "version": "1.2.0",
+ "file": "Streumail-1.2.0.exe",
+ "sha256": "13977fa29be27d4c16228df7c8f520002929e2661ae2decc8e013f467c22fa90",
+ "notes": "Neue Oberfläche, Einführung im Programm, mehrere Absender, Signaturen, formatierter Text, Feiertage, Antworten erkennen"
 }
